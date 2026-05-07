@@ -1,0 +1,7 @@
+[agents]
+max_threads = 12
+max_depth = 2
+
+[[skills.config]]
+path = "skills/openclaw-paper-writing/SKILL.md"
+enabled = true

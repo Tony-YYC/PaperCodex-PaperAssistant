@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenClaw Paper Writing"
+  short_description: "Coordinate rigorous academic paper drafting"
+  default_prompt: "Use $openclaw-paper-writing to plan and draft a research paper with Codex subagents."
